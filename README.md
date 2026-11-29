@@ -70,6 +70,8 @@ Company projects, including the engine behind Sasa Teguh Academy and weekly-rank
 
 #### Contributions
 
+- [tradoor-terminal/tradoor#7](https://github.com/tradoor-terminal/tradoor/pull/7): formula studies: a style each for all 32 lines, 16 fills and 16 marks a script may draw (merged)
+- [tradoor-terminal/tradoor#6](https://github.com/tradoor-terminal/tradoor/pull/6): short figures: one that rounds up to the next band is written in it, 1.0M rather than 1000K (merged)
 - [NousResearch/hermes-agent#159626](https://github.com/NousResearch/hermes-agent/pull/159626): pin telegram-app 0.7.1 (Ask Hermes, storage interface) (merged)
 - [solidcash/solidcash#8](https://github.com/solidcash/solidcash/pull/8): name the failing require when a constructor refuses (merged)
 - [solidcash/solidcash#9](https://github.com/solidcash/solidcash/pull/9): let a framed contract pay to a built-in locking bytecode (merged)
