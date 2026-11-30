@@ -103,4 +103,6 @@ I run [Sasa Teguh](https://sasateguh.com), a studio in Malaysia that builds webs
 
 #### Elsewhere
 
-[sasateguh.com/work](https://sasateguh.com/work): client sites, products and concepts
+[sasateguh.com/work](https://sasateguh.com/work): client sites, products and concepts  
+[AWS Builder Center](https://builder.aws.com/community/@aimanmalib) and [dev.to](https://dev.to/aimanmalib): articles, each with its data and code  
+[Google Scholar](https://scholar.google.com/citations?user=1s8h0YsAAAAJ) · [ORCID](https://orcid.org/0009-0000-1719-9800) · [Hugging Face](https://huggingface.co/aimanmalib) · [LinkedIn](https://www.linkedin.com/in/aimanmalib)
