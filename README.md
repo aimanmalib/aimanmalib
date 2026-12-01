@@ -66,6 +66,11 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [sisir](https://github.com/aimanmalib/sisir) | A linter that catches post-quantum key and signature mistakes in QoreChain Solidity contracts before you deploy, as a CLI, a GitHub Action or a web playground (TypeScript) |
 | [kalis](https://github.com/aimanmalib/kalis) | Fleet alerts that stay correct through dead zones: a Condense transform that restores event time for GPS telematics (HTML) |
 | [lunas](https://github.com/aimanmalib/lunas) | Even G2 glasses app: the seller sees PAID on the lens when a TON testnet payment is final, and a paired Telegram chat gets the receipt (TypeScript) |
+| [angkat-rumah](https://github.com/aimanmalib/angkat-rumah) | A turn-based browser puzzle: a village lifts a stilt house and you steer it. Game Off 2026 (TypeScript) |
+| [kawal](https://github.com/aimanmalib/kawal) | Know what a transaction will do before you sign it on QIE (TypeScript) |
+| [nightshift](https://github.com/aimanmalib/nightshift) | An on-call agent for a small server that only takes actions it can undo (Python) |
+| [ulas-hybrid](https://github.com/aimanmalib/ulas-hybrid) | Report card comments for a whole class. Gemini Nano writes each pupil's comment on the teacher's laptop; the cloud sees class totals only (HTML) |
+| [understudy](https://github.com/aimanmalib/understudy) | This page doesn't exist, so the understudy is playing it (JavaScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
