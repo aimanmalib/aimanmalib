@@ -60,9 +60,7 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [hash-hunters](https://github.com/aimanmalib/hash-hunters) | Tiny browser JRPG: every monster hatches from a real Sepolia block hash. No wallet needed (JavaScript) |
 | [degup](https://github.com/aimanmalib/degup) | Degup: a three-minute webcam game that checks if you can feel your own heartbeat. Electron app on the Presage SmartSpectra SDK (live pulse and breathing). Entry for the DEV Presage SmartSpectra SDK Challenge (TypeScript) |
 | [mentari](https://github.com/aimanmalib/mentari) | Solar certificates you can retire only once: an EVM burn and a Native receipt on QoreChain land in one Cross-VM transaction, or not at all. ML-DSA-87 signed meter readings. Built for Build Before Q-Day (TypeScript) |
-| [followthrough](https://github.com/aimanmalib/followthrough) | An OpenMinion agent that applies your CONTRIBUTING follow-up rules to issue threads every day and drafts each follow-up for a human to approve (Python) |
 | [kekal](https://github.com/aimanmalib/kekal) | Kekal: a warranty reserve on Solana that outlives the shop (TypeScript) |
-| [pelita](https://github.com/aimanmalib/pelita) | Keeps Reactive Network contracts lit: refuels a reactive contract from one tank when the system blacklists it for debt. Testnet entry, Reactive Omni Buildathon (Python) |
 | [sisir](https://github.com/aimanmalib/sisir) | A linter that catches post-quantum key and signature mistakes in QoreChain Solidity contracts before you deploy, as a CLI, a GitHub Action or a web playground (TypeScript) |
 | [kalis](https://github.com/aimanmalib/kalis) | Fleet alerts that stay correct through dead zones: a Condense transform that restores event time for GPS telematics (HTML) |
 | [lunas](https://github.com/aimanmalib/lunas) | Even G2 glasses app: the seller sees PAID on the lens when a TON testnet payment is final, and a paired Telegram chat gets the receipt (TypeScript) |
