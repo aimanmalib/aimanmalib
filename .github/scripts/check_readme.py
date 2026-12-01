@@ -7,6 +7,11 @@ import urllib.request
 
 text = open(sys.argv[1] if len(sys.argv) > 1 else "README.md", encoding="utf-8").read()
 failed = []
+# Hosts that refuse automated requests even though the page exists: LinkedIn answers 999 or 429 depending on the
+# network, Google Scholar 429 or 403. Such a link is reported as unverified, not broken; a 404 or any other code from
+# these hosts still fails.
+WALL = {403, 429, 999}
+BOT_WALL = {"www.linkedin.com": WALL, "linkedin.com": WALL, "scholar.google.com": WALL}
 
 columns = None
 for n, line in enumerate(text.splitlines(), 1):
@@ -31,6 +36,10 @@ for url in sorted(set(re.findall(r"\]\((https?://[^)\s]+)\)", text))):
         if code == 200 or code == 404:
             break
         time.sleep(3)
+    host = re.sub(r"^https?://([^/]+).*", r"\1", url)
+    if code in BOT_WALL.get(host, set()):
+        print(code, url, "(unverified: host refuses automated requests)")
+        continue
     print(code, url)
     if code != 200:
         failed.append(f"{url} → {code}")
