@@ -64,6 +64,8 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [kekal](https://github.com/aimanmalib/kekal) | Kekal: a warranty reserve on Solana that outlives the shop (TypeScript) |
 | [pelita](https://github.com/aimanmalib/pelita) | Keeps Reactive Network contracts lit: refuels a reactive contract from one tank when the system blacklists it for debt. Testnet entry, Reactive Omni Buildathon (Python) |
 | [sisir](https://github.com/aimanmalib/sisir) | A linter that catches post-quantum key and signature mistakes in QoreChain Solidity contracts before you deploy, as a CLI, a GitHub Action or a web playground (TypeScript) |
+| [kalis](https://github.com/aimanmalib/kalis) | Fleet alerts that stay correct through dead zones: a Condense transform that restores event time for GPS telematics (HTML) |
+| [lunas](https://github.com/aimanmalib/lunas) | Even G2 glasses app: the seller sees PAID on the lens when a TON testnet payment is final, and a paired Telegram chat gets the receipt (TypeScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
