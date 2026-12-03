@@ -69,6 +69,11 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [nightshift](https://github.com/aimanmalib/nightshift) | An on-call agent for a small server that only takes actions it can undo (Python) |
 | [ulas-hybrid](https://github.com/aimanmalib/ulas-hybrid) | Report card comments for a whole class. Gemini Nano writes each pupil's comment on the teacher's laptop; the cloud sees class totals only (HTML) |
 | [understudy](https://github.com/aimanmalib/understudy) | This page doesn't exist, so the understudy is playing it (JavaScript) |
+| [abadi](https://github.com/aimanmalib/abadi) | An endowment that lasts forever needs keys that outlast Q-Day (TypeScript) |
+| [arus](https://github.com/aimanmalib/arus) | Arus: a post-quantum rollup for smart-meter data on the QoreChain testnet (TypeScript) |
+| [ikrar](https://github.com/aimanmalib/ikrar) | Pay the solar installer only when the panels produce: a post-quantum milestone escrow on the QoreChain testnet (TypeScript) |
+| [imbang](https://github.com/aimanmalib/imbang) | An AI agent that offsets a building's electricity with solar certificates on QoreChain. The chain, not the model, caps what it can spend (HTML) |
+| [tirai](https://github.com/aimanmalib/tirai) | Smart meter readings sealed in the browser with ML-KEM-1024 so only your utility can open them, with hashes and consent on QoreChain (TypeScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
