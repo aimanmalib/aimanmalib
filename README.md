@@ -74,6 +74,7 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [ikrar](https://github.com/aimanmalib/ikrar) | Pay the solar installer only when the panels produce: a post-quantum milestone escrow on the QoreChain testnet (TypeScript) |
 | [imbang](https://github.com/aimanmalib/imbang) | An AI agent that offsets a building's electricity with solar certificates on QoreChain. The chain, not the model, caps what it can spend (HTML) |
 | [tirai](https://github.com/aimanmalib/tirai) | Smart meter readings sealed in the browser with ML-KEM-1024 so only your utility can open them, with hashes and consent on QoreChain (TypeScript) |
+| [otari-fight-night](https://github.com/aimanmalib/otari-fight-night) | Mozilla Otari Jam Sesh #1 entry: a local-model team that cleans a messy CSV through an Otari gateway (Python) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
