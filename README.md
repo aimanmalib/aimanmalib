@@ -82,6 +82,7 @@ Company projects, including the engine behind Sasa Teguh Academy and weekly-rank
 
 #### Contributions
 
+- [headroomlabs-ai/headroom#5082](https://github.com/headroomlabs-ai/headroom/pull/5082): key the Anthropic response cache on output-shaping fields (merged)
 - [defiprince-bit/vouch#1](https://github.com/defiprince-bit/vouch/pull/1): identity badges: Nostr links (Tambat) for the staker and verifiers (merged)
 - [lance-format/lance#11546](https://github.com/lance-format/lance/pull/11546): fold constant expressions without wrapping them in the column type (merged)
 - [lance-format/lance#11602](https://github.com/lance-format/lance/pull/11602): reject deletion offsets outside the fragment (merged)
