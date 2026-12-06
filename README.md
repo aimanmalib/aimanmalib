@@ -77,6 +77,10 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [otari-fight-night](https://github.com/aimanmalib/otari-fight-night) | Mozilla Otari Jam Sesh #1 entry: a local-model team that cleans a messy CSV through an Otari gateway (Python) |
 | [rangka](https://github.com/aimanmalib/rangka) | One bilingual skeleton, two school-office apps: room booking (Tempah) and attendance (Hadir). Press X on any screen to see the skeleton and the Kiro session that built each part. Kiroween 2026, Skeleton Crew (HTML) |
 | [shortage-bridge](https://github.com/aimanmalib/shortage-bridge) | Agent that finds a short part across two plant systems through Synapse-generated MCP servers, each number checked by a SQL oracle; Vibe-a-thon with 2nd Brain Labs (HTML) |
+| [pelita](https://github.com/aimanmalib/pelita) | Keeps Reactive Network contracts lit: refuels a reactive contract from one tank when the system blacklists it for debt. Testnet entry, Reactive Omni Buildathon (Python) |
+| [redah-desk](https://github.com/aimanmalib/redah-desk) | A disruption desk for parcel delivery. It reads official flood signals, holds the parcel first, then asks the buyer. Built with Codex in one day at the Sea x OpenAI Regional Codex Hackathon Malaysia (TypeScript) |
+| [saraf](https://github.com/aimanmalib/saraf) | Reactive Omni Buildathon entry, Reactive Meets AI track (Python) |
+| [sekejap](https://github.com/aimanmalib/sekejap) | Reactive Omni Buildathon entry, Every Second Counts track (Python) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
