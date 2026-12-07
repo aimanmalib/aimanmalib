@@ -81,6 +81,10 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [redah-desk](https://github.com/aimanmalib/redah-desk) | A disruption desk for parcel delivery. It reads official flood signals, holds the parcel first, then asks the buyer. Built with Codex in one day at the Sea x OpenAI Regional Codex Hackathon Malaysia (TypeScript) |
 | [saraf](https://github.com/aimanmalib/saraf) | Reactive Omni Buildathon entry, Reactive Meets AI track (Python) |
 | [sekejap](https://github.com/aimanmalib/sekejap) | Reactive Omni Buildathon entry, Every Second Counts track (Python) |
+| [aktuari](https://github.com/aimanmalib/aktuari) | Mortality tables for every coin CoinMarketCap has ever tracked (Python) |
+| [brokensince](https://github.com/aimanmalib/brokensince) | Triage agent for pandas bug reports: typed record with SIE, failing pytest, first broken release (HTML) |
+| [munim](https://github.com/aimanmalib/munim) | Infer-a-Thon (Superlinked x Geek Room) entry, Track 1: Agentic Businesses in India (HTML) |
+| [selaras](https://github.com/aimanmalib/selaras) | The website keeps up with the shop (TypeScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
