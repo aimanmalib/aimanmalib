@@ -85,6 +85,9 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [brokensince](https://github.com/aimanmalib/brokensince) | Triage agent for pandas bug reports: typed record with SIE, failing pytest, first broken release (HTML) |
 | [munim](https://github.com/aimanmalib/munim) | Infer-a-Thon (Superlinked x Geek Room) entry, Track 1: Agentic Businesses in India (HTML) |
 | [selaras](https://github.com/aimanmalib/selaras) | The website keeps up with the shop (TypeScript) |
+| [brokensince-sandbox](https://github.com/aimanmalib/brokensince-sandbox) | BrokenSince on a repo we own: finds the commit that broke a release, proposes a fix, opens the PR only after a maintainer approves (Python) |
+| [condense-http-sink-connector](https://github.com/aimanmalib/condense-http-sink-connector) | Condense connector: Kafka or NATS JetStream to any HTTP endpoint without losing a record when it goes down. Signed requests, idempotency keys, OAuth 2.0, Prometheus metrics (JavaScript) |
+| [condense-http-source-connector](https://github.com/aimanmalib/condense-http-source-connector) | Condense connector: any webhook or REST API into NATS JetStream or Kafka, acknowledged only after the broker stored it. Bearer token or HMAC, idempotency keys, OAuth 2.0 polling, Prometheus metrics (JavaScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
