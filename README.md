@@ -88,6 +88,8 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [brokensince-sandbox](https://github.com/aimanmalib/brokensince-sandbox) | BrokenSince on a repo we own: finds the commit that broke a release, proposes a fix, opens the PR only after a maintainer approves (Python) |
 | [condense-http-sink-connector](https://github.com/aimanmalib/condense-http-sink-connector) | Condense connector: Kafka or NATS JetStream to any HTTP endpoint without losing a record when it goes down. Signed requests, idempotency keys, OAuth 2.0, Prometheus metrics (JavaScript) |
 | [condense-http-source-connector](https://github.com/aimanmalib/condense-http-source-connector) | Condense connector: any webhook or REST API into NATS JetStream or Kafka, acknowledged only after the broker stored it. Bearer token or HMAC, idempotency keys, OAuth 2.0 polling, Prometheus metrics (JavaScript) |
+| [aktuari-mcp](https://github.com/aimanmalib/aktuari-mcp) | MCP server (stdio, stdlib only) for Aktuari's published CoinMarketCap life tables (Python) |
+| [exit-radar](https://github.com/aimanmalib/exit-radar) | Live CoinMarketCap listings scored against historical 12-month exit rates by rank band and age (stdlib only) (Python) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
