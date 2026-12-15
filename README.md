@@ -96,6 +96,8 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [sampul](https://github.com/aimanmalib/sampul) | Gift packets of test stock tokens on Base Sepolia: shared as a link, sealed until a set moment, kept as a keepsake once opened (TypeScript) |
 | [sharefeed](https://github.com/aimanmalib/sharefeed) | Share-equivalent prices for B20 tokenized stocks on Base, as a feed your contract already knows how to read (TypeScript) |
 | [nyata](https://github.com/aimanmalib/nyata) | Nyata is being built during Agent Stack 48 (lablab.build), inside the official 48-hour build window (HTML) |
+| [dclwatch](https://github.com/aimanmalib/dclwatch) | Verify Matter OTA software images against their Distributed Compliance Ledger (DCL) records (Python) |
+| [triadbom](https://github.com/aimanmalib/triadbom) | Verify SBOM, CBOM and AI-BOM claims against evidence extracted from IoT firmware (Python) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
