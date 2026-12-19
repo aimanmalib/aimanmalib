@@ -104,6 +104,8 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [qnx-parity](https://github.com/aimanmalib/qnx-parity) | Run an upstream test suite on QNX 8.0 over SSH, compare it with a Linux reference run, and require a written reason for every difference (HTML) |
 | [qnx-smbus](https://github.com/aimanmalib/qnx-smbus) | An SMBus host-controller driver for QNX 8.0, built on the QNX I2C Driver Development Kit (libi2c-master) (HTML) |
 | [twinslot-qnx](https://github.com/aimanmalib/twinslot-qnx) | Educational OTA update client for QNX 8.0, built to refuse 6 update attacks, survive kill -9 at every install step and roll back (Python) |
+| [quietdrill](https://github.com/aimanmalib/quietdrill) | Accessibility practice for autistic and neurodivergent students: a school fire drill with sound, surprise and crowd dials that start at zero (TypeScript) |
+| [sesen](https://github.com/aimanmalib/sesen) | Malay language data tasks, each one paid over Fiber Network (CKB testnet) (HTML) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
