@@ -106,6 +106,8 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [twinslot-qnx](https://github.com/aimanmalib/twinslot-qnx) | Educational OTA update client for QNX 8.0, built to refuse 6 update attacks, survive kill -9 at every install step and roll back (Python) |
 | [quietdrill](https://github.com/aimanmalib/quietdrill) | Accessibility practice for autistic and neurodivergent students: a school fire drill with sound, surprise and crowd dials that start at zero (TypeScript) |
 | [sesen](https://github.com/aimanmalib/sesen) | Malay language data tasks, each one paid over Fiber Network (CKB testnet) (HTML) |
+| [aih26](https://github.com/aimanmalib/aih26) | Vouch checks a supplier invoice before any money moves: the supplier, its GST number and bank account, then it pays, holds or hands the invoice to a person (HTML) |
+| [followthrough](https://github.com/aimanmalib/followthrough) | An OpenMinion agent that applies your CONTRIBUTING follow-up rules to issue threads every day and drafts each follow-up for a human to approve (Python) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
