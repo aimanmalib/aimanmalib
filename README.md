@@ -110,6 +110,10 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [followthrough](https://github.com/aimanmalib/followthrough) | An OpenMinion agent that applies your CONTRIBUTING follow-up rules to issue threads every day and drafts each follow-up for a human to approve (Python) |
 | [fitcarry](https://github.com/aimanmalib/fitcarry) | Check a home solar quote against your appliances and your city's sunshine before you pay (TypeScript) |
 | [script-wars-2026](https://github.com/aimanmalib/script-wars-2026) | Solutions for Script Wars 2026: five frontend missions built in the 24-hour window with plain HTML, CSS and JavaScript, no dependencies (JavaScript) |
+| [cutoff](https://github.com/aimanmalib/cutoff) | Cutoff: a Jira app (Atlassian Forge) that checks the plot geolocation files behind EUDR commodity shipments (HTML) |
+| [linkproof](https://github.com/aimanmalib/linkproof) | Launch checks for campaign links, from the Jira work item (HTML) |
+| [ratchet-skill](https://github.com/aimanmalib/ratchet-skill) | Ratchet is a Bitbucket merge check that freezes oversized files: a pull request that grows one from 1,432 to 1,498 lines fails |
+| [sunclaim](https://github.com/aimanmalib/sunclaim) | Jira app and Rovo agent that routes solar warranty claims: whose warranty applies, what evidence is missing, and a draft claim pack (TypeScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
