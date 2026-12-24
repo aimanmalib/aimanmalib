@@ -114,6 +114,9 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [linkproof](https://github.com/aimanmalib/linkproof) | Launch checks for campaign links, from the Jira work item (HTML) |
 | [ratchet-skill](https://github.com/aimanmalib/ratchet-skill) | Ratchet is a Bitbucket merge check that freezes oversized files: a pull request that grows one from 1,432 to 1,498 lines fails |
 | [sunclaim](https://github.com/aimanmalib/sunclaim) | Jira app and Rovo agent that routes solar warranty claims: whose warranty applies, what evidence is missing, and a draft claim pack (TypeScript) |
+| [lamplighter](https://github.com/aimanmalib/lamplighter) | A night crew of AI agents that clears SonarQube issues in a real repository and proves every fix it merges (TypeScript) |
+| [lamplighter-markdown-it](https://github.com/aimanmalib/lamplighter-markdown-it) | Mirror of markdown-it where the Lamplighter night crew merged 38 small SonarQube fixes in one night, each with a pin test and a green gate (TypeScript) |
+| [nod](https://github.com/aimanmalib/nod) | Nod is a WhatsApp front desk for small hotels and homestays, built on the Kipps WhatsApp AI agent (TypeScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
