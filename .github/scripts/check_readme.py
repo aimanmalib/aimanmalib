@@ -25,6 +25,7 @@ for n, line in enumerate(text.splitlines(), 1):
 
 for url in sorted(set(re.findall(r"\]\((https?://[^)\s]+)\)", text))):
     target = re.sub(r"^https://www\.npmjs\.com/package/", "https://registry.npmjs.org/", url)  # npmjs.com answers 403 to bots; the registry is the same source
+    target = re.sub(r"^https://orcid\.org/([\dX-]+)$", r"https://pub.orcid.org/v3.0/\1/record", target)  # orcid.org answers 403 to bots; the public API serves the same record
     for attempt in range(3):
         try:
             req = urllib.request.Request(target, headers={"User-Agent": "profile-readme-check"})
