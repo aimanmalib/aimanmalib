@@ -4,6 +4,15 @@ I build websites, SaaS products and AI tooling in Malaysia under **[Sasa Teguh](
 
 *Saya membina laman web, produk SaaS dan alat AI di Malaysia di bawah Sasa Teguh. Kebanyakan kodnya tertutup; produk dan laman klien di bawah sedang hidup, dan kod terbuka ada di profil ini.*
 
+#### Start here
+
+| Project | Why look |
+|---|---|
+| [Kekal](https://kekal.sasateguh.com) · [code](https://github.com/aimanmalib/kekal) | 1st in Malaysia and 7th of 551 ranked projects, Dev3pack Global Hackathon, November 2026 ([leaderboard](https://app.dev3pack.xyz/hackathon/leaderboard)) |
+| [Terkini](https://aimanmalib.github.io/terkini/) · [code](https://github.com/aimanmalib/terkini) | 1st, Tavily track, Global AI Hackathon ([announcement](https://www.linkedin.com/feed/update/urn:li:activity:7532736890186436608/)). Built on 20 and 21 November 2026 |
+| [Kawal](https://kawal.sasateguh.com) · [code](https://github.com/aimanmalib/kawal) | Best Student Team, QIE Mainnet Hackathon 3.0 ([winners](https://hackathon.qie.digital/)) |
+| [Rangka](https://tempah-rangka.sasateguh.com/en/masuk?demo=1) · [code](https://github.com/aimanmalib/rangka) | One skeleton, two school apps. Press X to see the shared parts |
+
 #### Products I run
 
 Built and run by me with Claude Code:
