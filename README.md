@@ -124,6 +124,8 @@ Company projects, including the engine behind Sasa Teguh Academy and weekly-rank
 
 #### Contributions
 
+- [baochip/bio-sim#9](https://github.com/baochip/bio-sim/pull/9): [AI] Report and patch BIO register fields 20 and 30 on lui/auipc; check 16-bit words (merged)
+- [baochip/bio-sim#11](https://github.com/baochip/bio-sim/pull/11): [AI] Check BIO register fields 20 and 30 on lui/auipc (merged)
 - [defiprince-bit/vouch#2](https://github.com/defiprince-bit/vouch/pull/2): identity badges on wall cards, and fixes to the merged badges (merged)
 - [headroomlabs-ai/headroom#5082](https://github.com/headroomlabs-ai/headroom/pull/5082): key the Anthropic response cache on output-shaping fields (merged)
 - [defiprince-bit/vouch#1](https://github.com/defiprince-bit/vouch/pull/1): identity badges: Nostr links (Tambat) for the staker and verifiers (merged)
