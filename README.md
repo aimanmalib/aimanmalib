@@ -12,6 +12,7 @@ I build websites, SaaS products and AI tooling in Malaysia under **[Sasa Teguh](
 | [Terkini](https://aimanmalib.github.io/terkini/) · [code](https://github.com/aimanmalib/terkini) | 1st, Tavily track, Global AI Hackathon ([announcement](https://www.linkedin.com/feed/update/urn:li:activity:7532736890186436608/)). Built on 20 and 21 November 2026 |
 | [Kawal](https://kawal.sasateguh.com) · [code](https://github.com/aimanmalib/kawal) | Best Student Team, QIE Mainnet Hackathon 3.0 ([winners](https://hackathon.qie.digital/)) |
 | [Rangka](https://tempah-rangka.sasateguh.com/en/masuk?demo=1) · [code](https://github.com/aimanmalib/rangka) | One skeleton, two school apps. Press X to see the shared parts |
+| [Kembar](https://kembar.sasateguh.com) · [code](https://github.com/aimanmalib/kembar) | A notes app rebuilt from an empty folder for Clone Hackathon |
 
 #### Products I run
 
