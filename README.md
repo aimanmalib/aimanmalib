@@ -127,6 +127,9 @@ Details for every product and client site: [aimanmalib.com/en/work](https://aima
 | [lamplighter-markdown-it](https://github.com/aimanmalib/lamplighter-markdown-it) | Mirror of markdown-it where the Lamplighter night crew merged 38 small SonarQube fixes in one night, each with a pin test and a green gate (TypeScript) |
 | [nod](https://github.com/aimanmalib/nod) | Nod is a WhatsApp front desk for small hotels and homestays, built on the Kipps WhatsApp AI agent (TypeScript) |
 | [tabir](https://github.com/aimanmalib/tabir) | Cloudflare access for AI agents without handing them a token, through a Terminal 3 TEE contract (TypeScript) |
+| [buntal](https://github.com/aimanmalib/buntal) | A small desktop game where a pufferfish inflates and rises only when you breathe with your belly, read from your webcam through the Presage SmartSpectra SDK (HTML) |
+| [kembar](https://github.com/aimanmalib/kembar) | Kembar is a from-scratch rebuild of the Google Keep web app, made as a rehearsal for Clone Hackathon (haX.baby): 72 hours on the clock, then additions and repairs (HTML) |
+| [masuk-waktu](https://github.com/aimanmalib/masuk-waktu) | Masuk Waktu is a small bilingual (Malay/English) agent that answers prayer-time questions for places in Malaysia, using JAKIM's public e-Solat data (Python) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
