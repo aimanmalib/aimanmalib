@@ -12,5 +12,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2   # a pull request is checked out as a merge commit; its first parent is main
       - name: Links answer and tables are well-formed
-        run: python3 .github/scripts/check_readme.py README.md
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          files="README.md projects.md"
+          if [ "$EVENT" = pull_request ]; then
+            changed=$(git diff --name-only HEAD^1 HEAD)
+            # Only the pages this pull request edits: a repository that closes breaks both pages, and one pull request
+            # fixes one page. A change to the check itself, or to neither page, runs it on both.
+            if ! grep -q '^\.github/' <<<"$changed"; then
+              files=$(grep -xE 'README\.md|projects\.md' <<<"$changed" || echo "$files")
+            fi
+          fi
+          failed=0
+          for f in $files; do
+            echo "== $f"
+            python3 .github/scripts/check_readme.py "$f" || failed=1
+          done
+          exit "$failed"
