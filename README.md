@@ -138,6 +138,7 @@ Company projects, including the engine behind Sasa Teguh Academy and weekly-rank
 
 #### Contributions
 
+- [headroomlabs-ai/headroom#5208](https://github.com/headroomlabs-ai/headroom/pull/5208): keep Gemini server-side tool parts on compression round trip (merged)
 - [baochip/bio-sim#9](https://github.com/baochip/bio-sim/pull/9): [AI] Report and patch BIO register fields 20 and 30 on lui/auipc; check 16-bit words (merged)
 - [baochip/bio-sim#11](https://github.com/baochip/bio-sim/pull/11): [AI] Check BIO register fields 20 and 30 on lui/auipc (merged)
 - [defiprince-bit/vouch#2](https://github.com/defiprince-bit/vouch/pull/2): identity badges on wall cards, and fixes to the merged badges (merged)
