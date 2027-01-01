@@ -92,6 +92,7 @@ Every public project and merged pull request. The short version is on [my profil
 | [buntal](https://github.com/aimanmalib/buntal) | A small desktop game where a pufferfish inflates and rises only when you breathe with your belly, read from your webcam through the Presage SmartSpectra SDK (HTML) |
 | [kembar](https://github.com/aimanmalib/kembar) | Kembar is a from-scratch rebuild of the Google Keep web app, made as a rehearsal for Clone Hackathon (haX.baby): 72 hours on the clock, then additions and repairs (HTML) |
 | [masuk-waktu](https://github.com/aimanmalib/masuk-waktu) | Masuk Waktu is a small bilingual (Malay/English) agent that answers prayer-time questions for places in Malaysia, using JAKIM's public e-Solat data (Python) |
+| [wira](https://github.com/aimanmalib/wira) | Know which customer paid on Stellar, also in tokens that lose the customer number. Try it on mainnet tokens in one simulation: no key, no XLM (TypeScript) |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
