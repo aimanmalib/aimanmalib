@@ -93,6 +93,9 @@ Every public project and merged pull request. The short version is on [my profil
 | [kembar](https://github.com/aimanmalib/kembar) | Kembar is a from-scratch rebuild of the Google Keep web app, made as a rehearsal for Clone Hackathon (haX.baby): 72 hours on the clock, then additions and repairs (HTML) |
 | [masuk-waktu](https://github.com/aimanmalib/masuk-waktu) | Masuk Waktu is a small bilingual (Malay/English) agent that answers prayer-time questions for places in Malaysia, using JAKIM's public e-Solat data (Python) |
 | [wira](https://github.com/aimanmalib/wira) | Know which customer paid on Stellar, also in tokens that lose the customer number. Try it on mainnet tokens in one simulation: no key, no XLM (TypeScript) |
+| [gantang](https://github.com/aimanmalib/gantang) | Small services for the Telegraph network that compute each answer from the figures in the question or read it from a named public record (Python) |
+| [gantang-penilai](https://github.com/aimanmalib/gantang-penilai) | Evaluator adapters for 14 Telegraph intent families, with one scoring server and repeatable tests (Python) |
+| [sang-kancil-submission](https://github.com/aimanmalib/sang-kancil-submission) | MCP agent for the NVIDIA Developer Live Agent Gauntlet, January 2027 |
 
 crewforge, learnpath and studypal work with any OpenAI-compatible provider (OpenAI, OpenRouter, Groq, Ollama and others); learnpath and studypal let you bring your own key. crewforge brings together four earlier tools, [codeguard](https://github.com/aimanmalib/codeguard), [documind](https://github.com/aimanmalib/documind), [apiforge](https://github.com/aimanmalib/apiforge) and [contentforge](https://github.com/aimanmalib/contentforge), which are now archived.
 
